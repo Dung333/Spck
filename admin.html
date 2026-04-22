@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý xe</title>
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+
+<h1 style="text-align:center">🚗 Quản lý xe</h1>
+
+<div class="admin-container">
+  <div class="admin-actions">
+  <input id="name" placeholder="Tên xe">
+  <input id="price" type="number" placeholder="Giá">
+  <input id="brand" placeholder="Hãng">
+  <input id="image" placeholder="Link ảnh (URL)"> <input id="specs" placeholder="Thông số (cách nhau bởi dấu ,)">
+  <input id="video" placeholder="Link video YouTube embed">
+
+  <button onclick="addCar()">➕ Thêm</button>
+</div>
+
+  <table class="car-table">
+    <thead>
+      <tr>
+        <th>Tên</th>
+        <th>Giá</th>
+        <th>Hãng</th>
+        <th>Thông số</th>
+        <th>Video</th>
+        <th>Tuỳ chỉnh</th>
+      </tr>
+    </thead>
+    <tbody id="carList"></tbody>
+  </table>
+</div>
+
+<script src="./scripts/admin.js"></script>
+</body>
+</html>

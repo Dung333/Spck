@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VNJX66Z0YF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-VNJX66Z0YF');
+  </script>
+  <script type="module" src="/scripts/home.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car shop</title>
+  <link rel="shortcut icon" href="./assets/icon.png" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Google Fonts Link For Icons -->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,1,0" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="./styles/main.css" />
+  
+  <link rel="stylesheet" href="./styles/home.css" />
+</head>
+
+<body>
+
+  <div class="navbar">
+    <a href="./index.html" style="
+          height: 100%;
+          width: auto;
+          font-size: 30px;
+          font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS',
+            sans-serif;
+        ">
+      <span>Honest Hanks used cars</span>
+    </a>
+    <div style="display: flex; gap: 15px">
+        
+      <div id="avatar-action-container"></div>
+    </div>
+  </div>
+ 
+
+<div class="car-showroom swiper">
+  <div class="swiper-wrapper">
+
+    
+    <div class="swiper-slide car-slide" data-name="VinFast VF 8">
+      <img src="/assets/vf8-trang.jpg" />
+      <div class="car-info">
+        <h2>VinFast VF 8</h2>
+        <p>Xe điện hiện đại - mạnh mẽ</p>
+        <div class="car-actions">
+          <button class="detail-btn">Xem ngay</button>
+          <a href="/test-drive.html" class="test-drive-btn">
+          <i class="fa-solid fa-car"></i> Lái thử
+          </a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="swiper-slide car-slide" data-name="Mercedes-Benz C-class">
+      <img src="/assets/IMG-1905-JPG.webp" />
+      <div class="car-info">
+        <h2>Mercedes-Benz C-Class</h2>
+        <p>Sang trọng - đẳng cấp</p>
+        <div class="car-actions">
+          <button class="detail-btn">Xem ngay</button>
+          <a href="/test-drive.html" class="test-drive-btn">
+          <i class="fa-solid fa-car"></i> Lái thử
+          </a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="swiper-slide car-slide" data-name="Audi Q3">
+      <img src="/assets/audi-q3-full-side-view-635941.webp" />
+      <div class="car-info">
+        <h2>Audi Q3</h2>
+        <p>Sang trọng - mạnh mẽ</p>
+        <div class="car-actions">
+          <button class="detail-btn">Xem ngay</button>
+          <a href="/test-drive.html" class="test-drive-btn">
+          <i class="fa-solid fa-car"></i> Lái thử
+          </a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="swiper-slide car-slide" data-name="Nissan Qashqai">
+      <img src="/assets/preview-928x522.jpg" />
+      <div class="car-info">
+        <h2>Nissan Qashqai</h2>
+        <p>Hiện đại</p>
+        <div class="car-actions">
+          <button class="detail-btn">Xem ngay</button>
+          <a href="/test-drive.html" class="test-drive-btn">
+          <i class="fa-solid fa-car"></i> Lái thử
+          </a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="swiper-slide car-slide" data-name="Toyota Corolla Altis">
+      <img src="/assets/Toyota-Altis-2023-0.webp" />
+      <div class="car-info">
+        <h2>Toyota Corolla Altis</h2>
+        <p>Nhỏ gọn - thanh lịch</p>
+        <div class="car-actions">
+          <button class="detail-btn">Xem ngay</button>
+          <a href="/test-drive.html" class="test-drive-btn">
+          <i class="fa-solid fa-car"></i> Lái thử
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+
+  <div class="swiper-pagination"></div>
+</div>
+
+<div class="filter-bar">
+  <input type="text" id="searchInput" placeholder="🔍 Tìm xe..." />
+
+  <select id="brandFilter">
+    <option value="all">Tất cả hãng</option>
+    <option value="VinFast">VinFast</option>
+    <option value="Mitsubishi">Mitsubishi</option>
+    <option value="Mazda">Mazda</option>
+    <option value="Nissan">Nissan</option>
+    <option value="Toyota">Toyota</option>
+  </select>
+
+  <select id="priceFilter">
+    <option value="all">Tất cả giá</option>
+    <option value="low">Dưới 1 tỷ</option>
+    <option value="mid">1 - 2 tỷ</option>
+    <option value="high">Trên 2 tỷ</option>
+  </select>
+</div>
+
+<div id="loginBox">
+  <input type="email" id="emailInput">
+  <button id="loginBtn">Đăng nhập</button>
+  <button onclick="logout()">Đăng xuất</button>
+</div>
+
+<div class="crud-panel">
+  <a href="admin.html" class="admin-btn">⚙️ Quản lý xe</a>
+</div>
+
+      <div class="product-grid">
+        
+        <div class="product-card" data-brand="VinFast" data-price="300000000" data-name="VinFast VF 3">
+          <img src="/assets/487507982_29172921018989946_3804077111269798508_n-1024x882.jpg" alt="Car 1" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">VinFast VF 3</h3>
+            <p class="product-price">300.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="VinFast" data-price="529000000" data-name="VinFast VF 5">
+          <img src="/assets/VinFastVF52023VnE7660JPG-1682062495.webp" alt="Car 2" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">VinFast VF 5</h3>
+            <p class="product-price">529.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Mazda" data-price="544000000" data-name="Mazda 2">
+          <img src="/assets/mazda-2-2024.jpg" alt="Car 3" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Mazda 2</h3>
+            <p class="product-price">544.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Mazda" data-price="600000000" data-name="Mazda 3">
+          <img src="/assets/Mazda32020VnE993047211573621051jpg-1631963909.webp" alt="Car 4" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Mazda 3</h3>
+            <p class="product-price">600.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Nissan" data-price="960000000" data-name="Nissan Navara">
+          <img src="/assets/nissan-navara-dai-dien-cc5a-c8d8_wm.webp" alt="Car 5" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Nissan Navara</h3>
+            <p class="product-price">960.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Ford" data-price="1099000000" data-name="Ford Everest">
+          <img src="/assets/everest-b77d-f691_wm.webp" alt="Car 6" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Ford Everest</h3>
+            <p class="product-price">1.099.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Ford" data-price="800000000" data-name="Ford Territory">
+          <img src="/assets/images.jpg" alt="Car 7" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Ford Territory</h3>
+            <p class="product-price">800.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Toyota" data-price="540000000" data-name="Toyota Vios">
+          <img src="/assets/345882046_1236790416952572_3822282176573332071_n.jpg" alt="Car 8" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Toyota Vios</h3>
+            <p class="product-price">540.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Toyota" data-price="1220000000" data-name="Toyota Camry">
+          <img src="/assets/b4dcef_c841d8cb9f6b4dbfabbf40ed29333abemv2.png" alt="Car 9" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Toyota Camry</h3>
+            <p class="product-price">1.220.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Toyota" data-price="1055000000" data-name="Toyota Fortuner">
+          <img src="/assets/images (1).jpg" alt="Car 10" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Toyota Fortuner</h3>
+            <p class="product-price">1.055.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Toyota" data-price="755000000" data-name="Toyota Yaris">
+          <img src="/assets/640-gia-xe-oto-toyota-yaris.jpg" alt="Car 11" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Toyota Yaris</h3>
+            <p class="product-price">600.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Kia" data-price="400000000" data-name="Kia Morning">
+          <img src="/assets/download.jpg" alt="Car 12" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Kia Morning</h3>
+            <p class="product-price">400.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Mitsubishi" data-price="560000000" data-name="Mitsubishi Xpander">
+          <img src="/assets/z7135345402866_b0c55bbe040eb3231b2110dc810e7679-scaled.jpg" alt="Car 13" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Mitsubishi Xpander</h3>
+            <p class="product-price">560.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Hyundai" data-price="360000000" data-name="Hyundai Grand i10">
+          <img src="/assets/z5574565869953_1e49583d0a8bded1081a4593c0666b1b-scaled-e1719795903701.jpg" alt="Car 14" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Hyundai Grand i10</h3>
+            <p class="product-price">360.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Suzuki" data-price="570000000" data-name="Suzuki Swift">
+          <img src="/assets/IMG-0559-jpeg-1750926405.webp" alt="Car 15" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Suzuki Swift</h3>
+            <p class="product-price">570.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Mazda" data-price="840000000" data-name="Mazda CX 5">
+          <img src="/assets/Hi-nh.webp" alt="Car 16" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Mazda CX 5</h3>
+            <p class="product-price">840.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Ford" data-price="1000000000" data-name="Ford Ranger">
+          <img src="/assets/images (2).jpg" alt="Car 17" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Ford Ranger</h3>
+            <p class="product-price">1.000.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Range Rover" data-price="6000000000" data-name="Range Rover Sport">
+          <img src="/assets/Range Rover Sport 2024 02.jpg" alt="Car 18" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Range Rover Sport</h3>
+            <p class="product-price">6.000.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Nissan" data-price="15000000000" data-name="Nissan GT-R R35">
+          <img src="/assets/gtr-nismo-1-1-1362.jpg" alt="Car 19" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Nissan GT-R R35</h3>
+            <p class="product-price">15.000.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-brand="Mercedes" data-price="7550000000" data-name="Mercedes AMG GT">
+          <img src="/assets/mercedes-amg-gt-2024-ra-mat-manh-va-nhieu-cong-nghe-nhung-gia-dat-1507.jpg" alt="Car 20" class="product-img">
+          <div class="product-info">
+            <h3 class="product-name">Mercedes AMG GT</h3>
+            <p class="product-price">7.550.000.000 đ</p>
+            <div class="action-row">
+              <a href="/test-drive.html" class="buy-btn">
+                <i class="fa-solid fa-car"></i> Đăng ký lái thử
+              </a>
+              <button class="info-btn" title="Xem thông tin">𝑖</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script type="module" src="./scripts/config.js"></script>
+  <script type="module" src="./scripts/home.js"></script>
+
+  <div id="carModal" class="modal">
+  <div class="modal-box">
+
+    <span class="close-btn">&times;</span>
+
+    <h2 id="modalName"></h2>
+    <p id="modalPrice"></p>
+
+    <h3>Thông số</h3>
+    <ul id="modalSpecs"></ul>
+
+    <h3>🎥 Video review</h3>
+    <div class="video-container">
+      <iframe id="modalVideo"
+        frameborder="0"
+        allow="autoplay; encrypted-media"
+        allowfullscreen>
+       </iframe>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
